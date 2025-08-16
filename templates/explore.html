@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Explore</title></head>
+<body>
+    <h2>Explore Salaries (Dummy Data)</h2>
+    <ul>
+        {% for i in range(data.labels|length) %}
+        <li>{{ data.labels[i] }}: ${{ data.salaries[i] }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
